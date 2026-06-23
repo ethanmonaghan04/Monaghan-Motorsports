@@ -1,0 +1,452 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monaghan Motorsports | NASCAR Truck Series Philanthropic Partnerships</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Custom Font Imports - AMG Style */
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .oswald-font {
+            font-family: 'Oswald', sans-serif;
+            text-transform: uppercase;
+        }
+
+        /* Color Palette */
+        .text-brand-red { color: #e60000; }
+        .bg-brand-red { background-color: #e60000; }
+        .border-brand-red { border-color: #e60000; }
+        
+        .text-brand-blue { color: #00ccff; }
+        .bg-brand-blue { background-color: #00ccff; }
+        
+        .text-brand-gold { color: #d4af37; }
+
+        /* Hero Section Overlay */
+        .hero-overlay {
+            background: linear-gradient(90deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.4) 100%);
+        }
+
+        /* Diagonal Cut Elements (AMG Style) */
+        .diagonal-bg {
+            position: relative;
+            z-index: 1;
+        }
+        .diagonal-bg::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #1a1a1a;
+            transform: skewY(-3deg);
+            transform-origin: 100%;
+            z-index: -1;
+        }
+
+        .stat-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(230, 0, 0, 0.2);
+        }
+
+        /* Placeholder image styling */
+        .img-placeholder {
+            background-color: #222;
+            background-image: linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%, #111), 
+                              linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%, #111);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* Button Hover Effects */
+        .btn-custom {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .btn-custom::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 100%; height: 0;
+            background: rgba(255,255,255,0.1);
+            transition: all 0.3s ease;
+            z-index: 1;
+        }
+        .btn-custom:hover::after {
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-sm border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="oswald-font text-3xl font-bold tracking-wider">
+                        MONAGHAN <span class="text-brand-red">MOTORSPORTS</span>
+                    </span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#vision" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium oswald-font tracking-wide">The Vision</a>
+                        <a href="#drivers" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium oswald-font tracking-wide">The Drivers</a>
+                        <a href="#philanthropy" class="text-gray-300 hover:text-brand-gold px-3 py-2 rounded-md text-sm font-medium oswald-font tracking-wide">Philanthropy</a>
+                        <a href="#truck-series" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium oswald-font tracking-wide">Truck Series Platform</a>
+                        <a href="#contact" class="bg-brand-red hover:bg-red-700 text-white px-6 py-2 rounded text-sm font-bold oswald-font tracking-widest btn-custom">PARTNER WITH US</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (AMG Style Split) -->
+    <div class="relative pt-20 pb-32 flex content-center items-center justify-center min-h-screen">
+        <!-- Background Image Placeholder -->
+        <div class="absolute top-0 w-full h-full bg-center bg-cover img-placeholder" style="z-index: -2;">
+            [Hero Image: NASCAR Truck Under the Lights]
+        </div>
+        <!-- Gradient Overlay -->
+        <div class="absolute top-0 w-full h-full hero-overlay" style="z-index: -1;"></div>
+        
+        <div class="container relative mx-auto px-4 max-w-7xl">
+            <div class="items-center flex flex-wrap">
+                <div class="w-full lg:w-7/12 px-4 ml-auto mr-auto text-left">
+                    <div class="pr-12">
+                        <p class="text-brand-gold font-bold tracking-widest text-sm mb-4 oswald-font"><i class="fas fa-globe-americas mr-2"></i> AN INTERNATIONAL MOTORSPORTS PLATFORM</p>
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                            DRIVING <span class="text-brand-red">LEGACIES</span><br>
+                            AT 180 MPH.
+                        </h1>
+                        <p class="mt-4 text-lg text-gray-300 leading-relaxed mb-8 max-w-2xl font-light">
+                            Monaghan Motorsports offers a revolutionary platform for ultra-high-net-worth individuals and global brands. We transform entries in the NASCAR Craftsman Truck Series into highly visible, high-speed billboards for your preferred global charity or corporate foundation.
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#contact" class="bg-brand-red text-white font-bold py-4 px-8 rounded shadow-lg hover:shadow-xl btn-custom oswald-font tracking-widest text-lg">
+                                SECURE YOUR PARTNERSHIP
+                            </a>
+                            <a href="#philanthropy" class="bg-transparent border border-white text-white font-bold py-4 px-8 rounded hover:bg-white hover:text-black transition duration-300 oswald-font tracking-widest text-lg">
+                                EXPLORE PHILANTHROPY
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Side Graphic / Stats -->
+                <div class="w-full lg:w-5/12 px-4 mt-12 lg:mt-0 hidden lg:block">
+                    <div class="bg-black/60 backdrop-blur-md border border-gray-800 p-8 rounded-lg shadow-2xl">
+                        <h3 class="text-2xl text-white mb-6 border-b border-brand-red pb-2">THE PLATFORM REACH</h3>
+                        
+                        <div class="mb-6">
+                            <p class="text-gray-400 text-sm oswald-font">NASCAR TRUCK SERIES VIEWERSHIP</p>
+                            <h4 class="text-3xl text-brand-blue">1.0M+ <span class="text-sm text-gray-500 font-normal">AVG. PER RACE</span></h4>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <p class="text-gray-400 text-sm oswald-font">DIGITAL IMPRESSIONS</p>
+                            <h4 class="text-3xl text-brand-gold">50M+ <span class="text-sm text-gray-500 font-normal">ANNUAL POTENTIAL</span></h4>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-400 text-sm oswald-font">B2B NETWORKING</p>
+                            <h4 class="text-2xl text-white">ELITE VIP HOSPITALITY</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- The Philanthropic Engine (Diagonal Section) -->
+    <section id="philanthropy" class="py-24 bg-gray-900 diagonal-bg">
+        <div class="container mx-auto px-4 max-w-7xl relative z-10">
+            <div class="flex flex-wrap items-center">
+                <div class="w-full md:w-5/12 px-4 mr-auto ml-auto mb-12 md:mb-0">
+                    <div class="text-brand-gold p-3 text-center inline-flex items-center justify-center w-16 h-16 mb-6 shadow-lg rounded-full bg-black border border-brand-gold">
+                        <i class="fas fa-hand-holding-heart text-2xl"></i>
+                    </div>
+                    <h2 class="text-4xl font-bold mb-4">THE <span class="text-brand-gold">PHILANTHROPIC</span> ENGINE</h2>
+                    <p class="text-lg font-light leading-relaxed mt-4 mb-4 text-gray-300">
+                        For international visionaries, traditional philanthropy often lacks visceral visibility. We offer a revolutionary alternative: <strong>Racing for a Cause</strong> on national television.
+                    </p>
+                    <p class="text-lg font-light leading-relaxed mt-0 mb-8 text-gray-300">
+                        By funding a Monaghan Motorsports NASCAR Truck Series entry, you place your philanthropic mission at the absolute center of our program. We drive immense public awareness, spark global media narratives, and leverage the passion of millions of North American racing fans for your chosen charity.
+                    </p>
+                    <ul class="list-none mt-6">
+                        <li class="py-2">
+                            <div class="flex items-center">
+                                <div><span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-black bg-brand-gold mr-3"><i class="fas fa-bullhorn"></i></span></div>
+                                <div><h4 class="text-gray-300">Massive National TV Broadcast Exposure</h4></div>
+                            </div>
+                        </li>
+                        <li class="py-2">
+                            <div class="flex items-center">
+                                <div><span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-black bg-brand-gold mr-3"><i class="fas fa-camera"></i></span></div>
+                                <div><h4 class="text-gray-300">Raw, High-Speed Digital Asset Creation</h4></div>
+                            </div>
+                        </li>
+                        <li class="py-2">
+                            <div class="flex items-center">
+                                <div><span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-black bg-brand-gold mr-3"><i class="fas fa-globe"></i></span></div>
+                                <div><h4 class="text-gray-300">A Global Legacy Built on Adrenaline</h4></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="w-full md:w-6/12 px-4 mr-auto ml-auto">
+                    <div class="relative flex flex-col min-w-0 break-words bg-black w-full shadow-lg rounded-lg border border-gray-800">
+                        <div class="w-full h-80 rounded-t-lg img-placeholder text-brand-gold">
+                            [Image: Truck Series Vehicle with Charity Branding]
+                        </div>
+                        <blockquote class="relative p-8 mb-4">
+                            <svg preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 583 95" class="absolute left-0 w-full block h-95-px -top-16">
+                                <polygon points="-30,95 583,95 583,65" class="fill-current text-black"></polygon>
+                            </svg>
+                            <h4 class="text-xl font-bold text-white oswald-font">NOT JUST AN ADVERTISEMENT</h4>
+                            <p class="text-md font-light mt-2 text-gray-400">
+                                "We don't just put a sticker on a truck. We integrate your foundation's narrative into every interview, every social post, and every race broadcast. It is high-performance storytelling."
+                            </p>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Drivers Section (Grid Layout) -->
+    <section id="drivers" class="py-24 bg-black border-y border-gray-800">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">THE <span class="text-brand-red">TALENT</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">A dual-threat narrative: the proven veteran champion passing the torch to the record-breaking prodigy.</p>
+            </div>
+
+            <div class="flex flex-wrap -mx-4">
+                <!-- Trevor Profile -->
+                <div class="w-full md:w-1/2 px-4 mb-12 md:mb-0">
+                    <div class="bg-gray-900 rounded-lg overflow-hidden border border-gray-800 stat-card h-full">
+                        <div class="h-64 img-placeholder border-b-4 border-brand-red text-brand-red">
+                            [Image: Trevor Monaghan Profile / Racing]
+                        </div>
+                        <div class="p-8">
+                            <p class="text-brand-red text-sm font-bold tracking-widest oswald-font mb-2">THE PROVEN VETERAN</p>
+                            <h3 class="text-3xl font-bold text-white mb-4">TREVOR MONAGHAN</h3>
+                            <p class="text-gray-400 mb-6 line-clamp-3">A dominant, record-setting career at legendary short tracks, bringing decades of experience and national-level expertise to the program.</p>
+                            
+                            <div class="grid grid-cols-2 gap-4 border-t border-gray-800 pt-6">
+                                <div>
+                                    <h4 class="text-2xl font-bold text-white">50+</h4>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">Career Wins</p>
+                                </div>
+                                <div>
+                                    <h4 class="text-2xl font-bold text-white">18</h4>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">NASCAR Canada Starts</p>
+                                </div>
+                                <div class="col-span-2">
+                                    <h4 class="text-lg font-bold text-brand-red">CHAMPION</h4>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">Flamboro Speedway Series</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rogan Profile -->
+                <div class="w-full md:w-1/2 px-4">
+                    <div class="bg-gray-900 rounded-lg overflow-hidden border border-gray-800 stat-card h-full">
+                        <div class="h-64 img-placeholder border-b-4 border-brand-blue text-brand-blue">
+                            [Image: Rogan Monaghan Trackside / Racing]
+                        </div>
+                        <div class="p-8">
+                            <p class="text-brand-blue text-sm font-bold tracking-widest oswald-font mb-2">THE FUTURE IS HERE</p>
+                            <h3 class="text-3xl font-bold text-white mb-4">ROGAN MONAGHAN</h3>
+                            <p class="text-gray-400 mb-6 line-clamp-3">Making his debut at 15 with immediate top-tier speed. Rogan is the record-setting prodigy ready to scale the national ranks.</p>
+                            
+                            <div class="grid grid-cols-2 gap-4 border-t border-gray-800 pt-6">
+                                <div>
+                                    <h4 class="text-2xl font-bold text-white">15</h4>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">Age at Debut</p>
+                                </div>
+                                <div>
+                                    <h4 class="text-2xl font-bold text-white">2024</h4>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">Rookie of the Year</p>
+                                </div>
+                                <div class="col-span-2">
+                                    <h4 class="text-lg font-bold text-brand-blue">LAP RECORD SETTER</h4>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">2nd Fastest in Ohsweken History</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NASCAR Truck Series Platform (Stats/Impact) -->
+    <section id="truck-series" class="py-24 bg-zinc-950">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex flex-wrap items-center">
+                <div class="w-full lg:w-6/12 px-4">
+                    <h2 class="text-4xl font-bold mb-6">THE <span class="text-brand-red">NASCAR TRUCK SERIES</span> PLATFORM</h2>
+                    <p class="text-gray-300 text-lg mb-8 font-light">
+                        Stepping up to the NASCAR Craftsman Truck Series offers unparalleled national television exposure. It is the perfect arena for an international investor looking to make a massive splash in the North American market, either for their corporate brand or a philanthropic foundation.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-red text-white">
+                                    <i class="fas fa-tv text-xl"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-white oswald-font">NATIONAL BROADCAST</h4>
+                                <p class="mt-1 text-gray-400">Live coverage on FOX Sports (FS1) reaching millions of passionate fans every race weekend.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-red text-white">
+                                    <i class="fas fa-users text-xl"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-white oswald-font">UNMATCHED BRAND LOYALTY</h4>
+                                <p class="mt-1 text-gray-400">NASCAR fans are #1 in sports for brand loyalty, actively supporting the companies and causes that sponsor their favorite drivers.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-red text-white">
+                                    <i class="fas fa-handshake text-xl"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-white oswald-font">ELITE B2B ENVIRONMENT</h4>
+                                <p class="mt-1 text-gray-400">VIP Hot Passes, garage tours, and meet-and-greets. The NASCAR paddock is one of the most powerful B2B networking environments in North America.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-6/12 px-4 mt-12 lg:mt-0">
+                    <div class="h-96 w-full rounded-lg shadow-2xl img-placeholder border border-gray-700">
+                        [Image: High-Action NASCAR Truck Series Pack Racing]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Tiers (AMG Style Clean Blocks) -->
+    <section class="py-24 bg-gray-900 diagonal-bg">
+        <div class="container mx-auto px-4 max-w-7xl relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">PARTNERSHIP <span class="text-brand-gold">TIERS</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Customizable packages designed for digital asset creation, B2B networking, and global philanthropic visibility.</p>
+            </div>
+
+            <div class="flex flex-wrap -mx-4 justify-center">
+                <!-- Tier 1: The Pinnacle (Truck Series) -->
+                <div class="w-full md:w-1/3 px-4 mb-8">
+                    <div class="bg-black border border-brand-gold rounded-lg p-8 h-full flex flex-col relative overflow-hidden stat-card">
+                        <div class="absolute top-0 right-0 bg-brand-gold text-black text-xs font-bold px-3 py-1 uppercase tracking-wider">Ultimate</div>
+                        <h3 class="text-2xl text-brand-gold mb-2">THE GLOBAL ALLIANCE</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest mb-6 border-b border-gray-800 pb-4">NASCAR Truck Series / Cup</p>
+                        <p class="text-gray-300 flex-grow mb-6">The ultimate philanthropic or corporate media play. A co-branded entry in the NASCAR Craftsman Truck Series (or select Cup races) for maximum international TV exposure and VIP garage access.</p>
+                        <div class="mt-auto">
+                            <p class="text-3xl font-bold text-white mb-4">CUSTOM <span class="text-sm text-gray-500 font-normal">/ P.O.R</span></p>
+                            <a href="#contact" class="block w-full text-center bg-transparent border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-black py-3 px-4 rounded font-bold transition duration-300 oswald-font tracking-wide">INQUIRE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 2: NASCAR Canada -->
+                <div class="w-full md:w-1/3 px-4 mb-8">
+                    <div class="bg-gray-900 border border-gray-700 rounded-lg p-8 h-full flex flex-col stat-card">
+                        <h3 class="text-2xl text-white mb-2">NATIONAL BROADCAST</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest mb-6 border-b border-gray-700 pb-4">NASCAR Canada Series</p>
+                        <p class="text-gray-300 flex-grow mb-6">Primary sponsorship for select national broadcast races. Includes high-end video production for your digital channels and prime TV visibility across Canada.</p>
+                        <div class="mt-auto">
+                            <p class="text-3xl font-bold text-white mb-4">~$15k <span class="text-sm text-gray-500 font-normal">/ RACE</span></p>
+                            <a href="#contact" class="block w-full text-center bg-gray-800 hover:bg-gray-700 text-white py-3 px-4 rounded font-bold transition duration-300 oswald-font tracking-wide">INQUIRE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 3: Grassroots -->
+                <div class="w-full md:w-1/3 px-4 mb-8">
+                    <div class="bg-gray-900 border border-brand-red rounded-lg p-8 h-full flex flex-col stat-card">
+                        <h3 class="text-2xl text-brand-red mb-2">REGIONAL DOMINANCE</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest mb-6 border-b border-gray-700 pb-4">OSCAAR Full Season (8 Races)</p>
+                        <p class="text-gray-300 flex-grow mb-6">Exclusive Title Sponsorship for the 8-race regional season. Full vehicle branding, custom media asset generation, and in-market grassroots impact.</p>
+                        <div class="mt-auto">
+                            <p class="text-3xl font-bold text-white mb-4">$20,000 <span class="text-sm text-gray-500 font-normal">/ SEASON</span></p>
+                            <a href="#contact" class="block w-full text-center bg-brand-red hover:bg-red-700 text-white py-3 px-4 rounded font-bold transition duration-300 oswald-font tracking-wide btn-custom">INQUIRE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 text-sm mt-4 italic">*Associate Sponsorships available from $1,000 - $10,000. All packages include full season branding on Rogan Monaghan's race car.</p>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section id="contact" class="py-20 bg-black border-t border-gray-800">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-6">LET'S BUILD A <span class="text-brand-red">LEGACY</span></h2>
+            <p class="text-xl text-gray-300 mb-10 font-light">Every brand and foundation is different. Contact us directly to architect a custom international sponsorship package built around your specific philanthropic goals.</p>
+            
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="bg-gray-900 border-l-4 border-brand-red p-6 rounded text-left min-w-[300px]">
+                    <p class="text-sm text-brand-red font-bold tracking-widest oswald-font mb-1">TEAM OWNER & DRIVER</p>
+                    <h4 class="text-2xl text-white font-bold mb-2">TREVOR MONAGHAN</h4>
+                    <p class="text-xl text-gray-300"><i class="fas fa-phone-alt text-brand-red mr-2 text-sm"></i> 905-869-2053</p>
+                </div>
+                
+                <div class="bg-gray-900 border-l-4 border-brand-blue p-6 rounded text-left min-w-[300px]">
+                    <p class="text-sm text-brand-blue font-bold tracking-widest oswald-font mb-1">DRIVER</p>
+                    <h4 class="text-2xl text-white font-bold mb-2">ROGAN MONAGHAN</h4>
+                    <p class="text-xl text-gray-300"><i class="fas fa-phone-alt text-brand-blue mr-2 text-sm"></i> 289-887-4020</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 py-8 border-t border-gray-900">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-600 text-sm oswald-font tracking-widest">
+                &copy; 2026 MONAGHAN MOTORSPORTS. ALL RIGHTS RESERVED. <br>
+                <span class="text-xs font-sans mt-2 block">Designed for Global Impact.</span>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+```
